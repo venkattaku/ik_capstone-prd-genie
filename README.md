@@ -36,6 +36,8 @@ Design rules that the prompts and the code enforce:
 |---|---|
 | `workflow/prd-genie.n8n.json` | The n8n workflow export. Import it in n8n (Workflows > Import from file). Credentials are referenced by id/name only; no keys are included. |
 | `scripts/build_workflow.py` | Readable source for the prompts and code nodes; regenerates the JSON above (`python3 scripts/build_workflow.py > workflow/prd-genie.n8n.json`). |
+| `docs/design-document.md` | Design document (as built, with known gaps). |
+| `docs/demo-script.md` | 5-minute demo recording script. |
 | `docs/baseline-results.md` | The 12 baseline test inputs, outputs, execution ids and verdicts, plus what changed during testing. |
 | `docs/architecture.svg`, `docs/architecture.png` | Architecture diagram (`scripts/make_diagram.py` regenerates the SVG). |
 | `docs/PRD-Genie-deck.pptx` | 7-slide project deck. |
